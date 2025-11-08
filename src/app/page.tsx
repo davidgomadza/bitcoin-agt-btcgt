@@ -141,7 +141,7 @@ export default function WalletPage() {
           <CardHeader>
             <CardDescription>Total Balance</CardDescription>
             <CardTitle className="text-4xl font-bold tracking-tighter">
-              {selectedCoin.amount.split(' ')[0]} <span className="text-2xl text-muted-foreground">{selectedCoin.symbol}</span>
+              {selectedCoin.amount} <span className="text-2xl text-muted-foreground">{selectedCoin.symbol}</span>
             </CardTitle>
           </CardHeader>
           <CardContent className="flex gap-2">
@@ -185,7 +185,7 @@ export default function WalletPage() {
                           <span className="font-medium">{tx.type}</span>
                         </div>
                       </TableCell>
-                      <TableCell>{tx.amount}</TableCell>
+                      <TableCell>{`${tx.amount} ${tx.symbol}`}</TableCell>
                       <TableCell className="hidden md:table-cell">{tx.date}</TableCell>
                       <TableCell className="text-right">
                         <StatusBadge status={tx.status} />
