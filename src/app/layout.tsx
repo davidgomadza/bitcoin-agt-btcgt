@@ -3,7 +3,7 @@ import './globals.css';
 import { Toaster } from "@/components/ui/toaster";
 
 export const metadata: Metadata = {
-  title: 'MultiCoin Wallet Pro',
+  title: 'Bitcoin AGT BTCGT',
   description: 'A professional multi-coin crypto wallet.',
 };
 
